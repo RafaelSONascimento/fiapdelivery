@@ -1,6 +1,8 @@
-# FiapDelivery 🚚
+#CP2 POO
 
-Sistema de logística desenvolvido em Java com foco em:
+ FiapDelivery 🚚
+ 
+Atualização do código enviado pelo professor usando Java com foco em:
 
 - Encapsulamento
 - Herança
